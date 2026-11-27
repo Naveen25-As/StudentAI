@@ -1,209 +1,268 @@
-# 🎓 StudentAI — AI-Powered Student Performance & Result Prediction System
+<div align="center">
 
-StudentAI is an AI-powered academic performance analysis and result prediction application designed for BCA and B.Tech Computer Science students and faculty. It combines a React-based dashboard, a Python FastAPI backend, a Scikit-learn machine learning pipeline, and MongoDB persistence to help analyze academic performance and estimate future results.
+# 🎓 StudentAI
 
-## 🚀 Live Demo
+### AI-Powered Student Performance Analysis & Prediction System
 
-🌐 **Frontend:** [Launch StudentAI](https://student-ai-bice.vercel.app/)
+An intelligent academic dashboard designed to analyze student performance, estimate academic outcomes, identify potential risks, and provide data-driven insights for academic improvement.
 
-⚙️ **Backend API:** [StudentAI API](https://studentai-api-u23u.onrender.com/)
+<br>
 
-📚 **API Documentation:** [Explore Swagger UI](https://studentai-api-u23u.onrender.com/docs)
+<img src="https://img.shields.io/badge/Frontend-React%20%7C%20TypeScript-3178C6?style=for-the-badge&logo=react&logoColor=white" />
+<img src="https://img.shields.io/badge/Backend-FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white" />
+<img src="https://img.shields.io/badge/ML-Scikit--learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white" />
+<img src="https://img.shields.io/badge/Database-MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white" />
 
-💻 **Source Code:** [View Repository on GitHub](https://github.com/Naveen25-As/StudentAI/edit/main/README.md)
+<br><br>
 
-![Frontend](https://img.shields.io/badge/Frontend-Vercel-black?logo=vercel)
-![Backend](https://img.shields.io/badge/Backend-FastAPI-009688?logo=fastapi)
-![Python](https://img.shields.io/badge/Python-3.11-blue?logo=python)
-![Machine Learning](https://img.shields.io/badge/ML-Scikit--learn-F7931E?logo=scikitlearn)
-![Database](https://img.shields.io/badge/Database-MongoDB-47A248?logo=mongodb)
+[🌐 Live Application](https://student-ai-bice.vercel.app/) · [⚙️ Backend API](https://studentai-api-u23u.onrender.com/) · [📚 API Documentation](https://studentai-api-u23u.onrender.com/docs) · [💻 Source Code](https://github.com/Naveen25-As/StudentAI)
 
----
-
-## 📌 Table of Contents
-
-* [Overview](#-overview)
-* [Key Features](#-key-features)
-* [Technology Stack](#️-technology-stack)
-* [System Architecture](#️-system-architecture)
-* [Getting Started](#-getting-started-locally)
-* [Machine Learning Pipeline](#-machine-learning-pipeline)
-* [API Endpoints](#-api-endpoints)
-* [Live vs. Sample Data](#-live-vs-sample-data)
-* [Future Enhancements](#-future-enhancements)
-* [License](#-license)
-* [Author](#-author)
+</div>
 
 ---
 
-## 🌟 Overview
+## 📌 Overview
 
-StudentAI helps students and faculty explore academic performance through interactive dashboards, academic indicators, machine learning predictions, and personalized improvement recommendations.
+**StudentAI** is an AI-powered academic performance analysis and prediction application designed for students and faculty.
 
-The application is designed to bring together academic records, attendance information, study habits, and previous semester performance in one place.
+The application combines an interactive academic dashboard, a machine learning prediction pipeline, backend APIs, and database persistence to provide insights into academic performance.
 
-### 🎯 Project Objectives
+Students can explore academic indicators based on attendance, internal assessment marks, assignments, previous semester performance, and study habits.
 
-* Estimate future academic performance using machine learning.
-* Analyze attendance, assignments, internal assessments, and previous academic results.
-* Identify potential academic risks.
-* Present performance trends through interactive charts.
-* Provide recommendations to help students improve their academic performance.
-* Demonstrate the integration of frontend development, backend APIs, machine learning, and database technologies.
+The system is designed to help identify potential academic risks, visualize performance trends, and provide recommendations for improvement.
 
 ---
 
 ## ✨ Key Features
 
-### 1. 📊 Academic Overview Dashboard
+### 📊 Academic Dashboard
 
-* Summary cards for predicted marks, expected grade, pass probability, attendance, and academic risk.
-* Semester performance trajectory comparing previous semester results with predicted performance.
-* Subject competency indicators for Python, DBMS, Web Development, Computer Networks, and Mathematics IV.
-* Academic improvement recommendations.
-* Recent prediction history with filtering options.
+- Predicted academic performance overview.
+- Expected grade and academic indicators.
+- Attendance and academic risk visualization.
+- Semester performance trajectory.
+- Subject-level competency indicators.
+- Personalized academic improvement recommendations.
+- Prediction history and filtering.
 
-### 2. 🤖 Academic Performance Prediction
+### 🤖 Academic Performance Prediction
 
-The prediction interface organizes academic information into three categories.
+Analyze academic information through multiple input categories.
 
-**Section A — Current Academic Performance**
+**Current Academic Performance**
+- Attendance percentage
+- Continuous Internal Assessment (CIA) marks
+- Assignment scores
+- Practical performance
+- Viva performance
 
-* Attendance percentage.
-* Continuous Internal Assessment (CIA) marks.
-* Assignment marks.
-* Practical and viva performance.
-* Attendance warnings for students below the required threshold.
+**Previous Academic Performance**
+- Previous semester SGPA
+- Cumulative academic percentage
+- Active backlogs
 
-**Section B — Previous Academic Performance**
+**Study Habits**
+- Daily study hours
+- Sleep duration
+- Extracurricular activity hours
 
-* Previous semester SGPA.
-* Cumulative academic percentage.
-* Active backlogs.
+The application processes the supplied information to generate academic performance estimates and associated indicators.
 
-**Section C — Study Habits**
+### 📄 Prediction Reports
 
-* Daily study hours.
-* Sleep duration.
-* Extracurricular activity hours.
+- Predicted academic scores.
+- Expected grades and classifications.
+- Subject-level performance estimates.
+- Strengths and improvement areas.
+- Academic recommendations.
+- Visual indicators of contributing academic factors.
 
-The prediction interface provides estimated academic indicators and performance risk information based on the active prediction implementation.
+### 📈 Academic Analytics
 
-### 3. 📄 Performance Prediction Report
+- Semester performance progression.
+- Attendance and marks comparisons.
+- Subject competency visualizations.
+- Prediction history.
+- Search and filtering functionality.
 
-The report interface is designed to present:
+### 🏫 Faculty & Admin Dashboard
 
-* Predicted academic scores.
-* Expected grade and performance classification.
-* Subject-level performance estimates.
-* Strengths and areas requiring improvement.
-* Recommended actions for academic improvement.
-* Visual indicators explaining contributing academic factors.
+- Academic risk overview.
+- Attendance compliance indicators.
+- Student support identification.
+- Academic advisory notices.
 
-**Note:** Feature-attribution charts and other explanatory indicators should be interpreted according to their underlying implementation. They should not be considered genuine SHAP explanations unless calculated using the SHAP library and the trained model.
+> Demonstration dashboards may contain sample or illustrative student statistics rather than actual institutional records.
 
-### 4. 📈 Academic Analytics & History
+---
 
-* Semester performance progression.
-* Attendance and marks comparison.
-* Subject competency visualizations.
-* Searchable prediction history.
-* Filtering of historical prediction records.
+## 🖥️ Screenshots
 
-### 5. 🏫 Admin & Faculty Portal
+<!-- Replace the paths below with your actual screenshots -->
 
-The interface includes features designed for academic monitoring:
+### Academic Dashboard
 
-* Cohort-level academic risk visualization.
-* Attendance compliance indicators.
-* Identification of students who may need academic support.
-* Academic advisory notices.
+![StudentAI Dashboard](./screenshots/dashboard.png)
 
-**Data note:** Cohort totals and student statistics displayed in demonstration dashboards should be identified as sample data unless they are generated from actual connected records.
+### Performance Prediction
+
+![StudentAI Prediction](./screenshots/prediction.png)
+
+### Prediction Report
+
+![StudentAI Report](./screenshots/report.png)
+
+### Academic Analytics
+
+![StudentAI Analytics](./screenshots/analytics.png)
 
 ---
 
 ## 🛠️ Technology Stack
 
-| Category            | Technologies            |
-| ------------------- | ----------------------- |
-| Frontend            | React, TypeScript, Vite |
-| UI & Styling        | Tailwind CSS            |
-| Data Visualization  | Recharts                |
-| Backend             | Python, FastAPI         |
-| Machine Learning    | Scikit-learn            |
-| Data Processing     | Pandas, NumPy           |
-| Model Persistence   | Joblib                  |
-| Database            | MongoDB                 |
-| API Documentation   | Swagger UI / OpenAPI    |
-| Frontend Deployment | Vercel                  |
-| Backend Deployment  | Render                  |
-| Version Control     | Git and GitHub          |
+| Category | Technology |
+|---|---|
+| Frontend | React, TypeScript, Vite |
+| UI & Styling | Tailwind CSS |
+| Data Visualization | Recharts |
+| Backend | Python, FastAPI |
+| Machine Learning | Scikit-learn |
+| Data Processing | Pandas, NumPy |
+| Model Persistence | Joblib |
+| Database | MongoDB |
+| API Documentation | Swagger UI / OpenAPI |
+| Frontend Deployment | Vercel |
+| Backend Deployment | Render |
+| Version Control | Git, GitHub |
 
 ---
 
 ## 🏗️ System Architecture
 
-```text
-                   ┌──────────────────────────┐
-                   │       User / Student     │
-                   └────────────┬─────────────┘
-                                │
-                                ▼
-                   ┌──────────────────────────┐
-                   │     React + TypeScript   │
-                   │       Vite Frontend      │
-                   │       (Vercel)           │
-                   └────────────┬─────────────┘
-                                │
-                         HTTP / REST API
-                                │
-                                ▼
-                   ┌──────────────────────────┐
-                   │       FastAPI Backend    │
-                   │        (Render)          │
-                   └────────────┬─────────────┘
-                                │
-                  ┌─────────────┴─────────────┐
-                  ▼                           ▼
-       ┌─────────────────────┐    ┌─────────────────────┐
-       │ Scikit-learn Model  │    │   MongoDB Database  │
-       │ Academic Prediction │    │ Prediction Records  │
-       └─────────────────────┘    └─────────────────────┘
+```mermaid
+flowchart TD
+    A[Student / Faculty] --> B[React + TypeScript Frontend]
+    B --> C[REST API Communication]
+    C --> D[FastAPI Backend]
+
+    D --> E[Prediction Pipeline]
+    D --> F[MongoDB Database]
+
+    E --> G[Scikit-learn Model]
+    G --> H[Academic Prediction]
+
+    H --> I[Frontend Dashboard]
+    F --> J[Prediction History]
+    J --> I
 ```
 
-### Prediction Workflow
+### Application Workflow
 
 1. The user enters academic and study-habit information.
-2. The frontend sends the prediction request to the backend when the live API is configured and available.
-3. FastAPI validates the request.
-4. The prediction pipeline processes the input using the trained model.
-5. The backend returns the prediction response.
-6. The frontend displays the result and associated academic indicators.
+2. The frontend submits the prediction request when the backend is available and configured.
+3. FastAPI validates and processes the request.
+4. The prediction pipeline prepares the input features.
+5. The trained Scikit-learn model generates the prediction.
+6. The backend returns the prediction response.
+7. The frontend displays academic indicators and recommendations.
 
-If the backend is unavailable, the frontend may use its configured illustrative prediction logic instead. The interface should clearly distinguish illustrative estimates from model-generated results.
+If the backend is unavailable, the application may use its configured illustrative prediction logic. Illustrative estimates are not the same as results generated by the trained ML model.
 
 ---
 
-## 💻 Getting Started Locally
+## 🧠 Machine Learning Pipeline
 
-Follow these instructions to run StudentAI on your computer.
+StudentAI uses a Scikit-learn-based machine learning pipeline to estimate academic performance.
+
+### Pipeline
+
+```text
+Academic Dataset
+       │
+       ▼
+Data Preparation
+       │
+       ▼
+Feature Processing
+       │
+       ▼
+Candidate Model Training
+       │
+       ▼
+Model Evaluation
+       │
+       ▼
+Model Selection
+       │
+       ▼
+Model Persistence
+       │
+       ▼
+FastAPI Prediction Endpoint
+       │
+       ▼
+Academic Performance Estimate
+```
+
+### Candidate Models
+
+The training workflow includes candidate regression models such as:
+
+- Ridge Regression
+- Decision Tree Regressor
+- Random Forest Regressor
+- Gradient Boosting Regressor
+
+The configured training process evaluates candidate models and selects a model according to its evaluation procedure.
+
+> **Model limitations:** Model performance depends on the training dataset, feature quality, evaluation methodology, and implementation. Predictions should be treated as estimates rather than guaranteed academic outcomes. Synthetic datasets and their evaluation results do not establish real-world predictive accuracy.
+
+---
+
+## 🔌 API Documentation
+
+StudentAI's backend is built with FastAPI and provides interactive API documentation.
+
+### Explore the API
+
+[**Open Swagger UI →**](https://studentai-api-u23u.onrender.com/docs)
+
+| Resource | Description |
+|---|---|
+| Backend API | Backend service |
+| Swagger UI | Interactive API documentation |
+| Health Check | Service health endpoint, depending on backend configuration |
+| Prediction API | Academic prediction endpoint, depending on implementation |
+
+The exact API routes and request/response schemas can be explored through the deployed Swagger documentation.
+
+---
+
+## 🌐 Live Deployment
+
+| Component | Deployment | Link |
+|---|---|---|
+| Frontend | Vercel | [Launch StudentAI](https://student-ai-bice.vercel.app/) |
+| Backend | Render | [StudentAI API](https://studentai-api-u23u.onrender.com/) |
+| API Documentation | FastAPI Swagger | [Explore API](https://studentai-api-u23u.onrender.com/docs) |
+
+---
+
+## 🚀 Getting Started
+
+Run StudentAI locally for development.
 
 ### Prerequisites
 
-Install the following:
-
-* Python 3.11 or a compatible supported version.
-* Node.js and npm.
-* Git.
-* MongoDB, if you want to use a local MongoDB database.
+- Python 3.11 or compatible version
+- Node.js and npm
+- Git
+- MongoDB, if using a local database
 
 ### 1. Clone the Repository
 
-Replace the repository URL below with your actual StudentAI repository URL if it is different.
-
 ```bash
-git clone <YOUR-STUDENTAI-REPOSITORY-URL>
+git clone https://github.com/Naveen25-As/StudentAI.git
 cd StudentAI
 ```
 
@@ -213,17 +272,15 @@ cd StudentAI
 npm install
 ```
 
-Start the frontend development server:
+### 3. Start the Frontend
 
 ```bash
 npm run dev
 ```
 
-Open the local URL printed in your terminal. Depending on the Vite configuration, it may be `http://localhost:3000` or `http://localhost:5173`.
+Open the local development URL provided by Vite.
 
-### 3. Set Up the Python Environment
-
-Create a virtual environment:
+### 4. Create a Python Virtual Environment
 
 **Windows PowerShell**
 
@@ -232,30 +289,26 @@ python -m venv .venv
 .\.venv\Scripts\Activate.ps1
 ```
 
-Install the backend dependencies:
+### 5. Install Backend Dependencies
 
 ```bash
 pip install -r backend/requirements.txt
 ```
 
-### 4. Generate the Dataset and Train the Model
-
-If you want to regenerate the training dataset and train the model, run:
+### 6. Generate Dataset and Train the Model
 
 ```bash
 python backend/ml/dataset_generator.py
 python backend/ml/train.py
 ```
 
-These commands are intended to generate academic records and train the configured machine learning pipeline. The exact output files depend on the repository implementation.
+Ensure the training scripts complete successfully and generate the required model artifacts before starting the backend, if required by your implementation.
 
-Ensure the training scripts complete successfully before starting the backend if the application requires a generated model file.
+### 7. Configure Environment Variables
 
-### 5. Configure Environment Variables
+Create the required environment configuration for your frontend and backend.
 
-Create a `.env` file in the appropriate project directory and configure the environment variables required by your implementation.
-
-Example:
+Example configuration:
 
 ```env
 MONGODB_URI=mongodb://localhost:27017
@@ -263,142 +316,115 @@ DATABASE_NAME=studentai_db
 VITE_API_URL=http://localhost:8000/api/v1
 ```
 
-**Important:**
+Make sure each variable is placed in the appropriate environment configuration and read by the corresponding application component.
 
-* Place frontend variables where Vite can read them.
-* Configure backend variables in the environment used by FastAPI.
-* Confirm that the application loads each variable from the correct location.
-* Never commit credentials, API keys, or production database connection strings to GitHub.
-* Keep `.env` files out of version control and provide a safe `.env.example` instead.
+**Security:**
+- Never commit API keys or credentials.
+- Keep `.env` files out of version control.
+- Use an `.env.example` file to document required variables.
+- Use secure production credentials.
 
-### 6. Start the FastAPI Backend
-
-From the project root, run:
+### 8. Start the Backend
 
 ```bash
 python -m uvicorn backend.main:app --reload --host 127.0.0.1 --port 8000
 ```
 
-The backend should be available at:
+Backend address:
 
-* **API Base URL:** `http://127.0.0.1:8000/api/v1`
-* **Swagger Documentation:** `http://127.0.0.1:8000/docs`
-* **Health Check:** `http://127.0.0.1:8000/api/v1/health`
-
-The health-check URL assumes that your application defines this route. If your route differs, use the endpoint configured in your backend.
-
-### 7. Configure MongoDB
-
-For a local MongoDB installation, configure:
-
-```env
-MONGODB_URI=mongodb://localhost:27017
-DATABASE_NAME=studentai_db
+```text
+http://127.0.0.1:8000
 ```
 
-Ensure MongoDB is running before starting the backend.
+API Documentation:
 
-Alternatively, use MongoDB Atlas by configuring your connection string in the backend environment. Keep the connection string private.
-
----
-
-## 🧠 Machine Learning Pipeline
-
-StudentAI uses a Scikit-learn machine learning pipeline to estimate academic performance.
-
-The training workflow is intended to:
-
-1. Generate or load an academic dataset.
-2. Prepare input features and target values.
-3. Train and evaluate candidate regression models.
-4. Select a model based on the configured evaluation procedure.
-5. Save the trained model for inference.
-6. Load the saved model in the prediction backend.
-7. Return predictions through the FastAPI API.
-
-The candidate models described in the project include:
-
-* Ridge Regression
-* Decision Tree Regressor
-* Random Forest Regressor
-* Gradient Boosting Regressor
-
-The training script is configured to evaluate models using cross-validation.
-
-**Model evaluation note:** Dataset size, evaluation metrics, cross-validation results, and model performance should be reported from the actual generated dataset and training output. Synthetic training data and evaluation results alone do not establish real-world prediction accuracy.
-
----
-
-## 🔌 API Endpoints
-
-The deployed backend provides API documentation through FastAPI's Swagger UI.
-
-**Explore the API:** [StudentAI Swagger Documentation](https://studentai-api-u23u.onrender.com/docs)
-
-The following are example endpoint descriptions; confirm the actual routes in Swagger UI before relying on them.
-
-| Endpoint          | Purpose                                   |
-| ----------------- | ----------------------------------------- |
-| `/docs`           | Interactive API documentation             |
-| `/api/v1/health`  | Backend health check, if configured       |
-| `/api/v1/predict` | Academic prediction, if configured        |
-| Additional routes | Determined by the implemented API routers |
+```text
+http://127.0.0.1:8000/docs
+```
 
 ---
 
 ## 🔬 Live vs. Illustrative Predictions
 
-StudentAI distinguishes between backend-generated predictions and illustrative frontend estimates.
+StudentAI may operate using either backend-generated predictions or illustrative frontend estimates, depending on backend availability and application configuration.
 
-### Live Backend Mode
+### Live ML Prediction
 
-When the FastAPI service is available and the frontend is configured correctly:
+When the backend is available and properly configured:
 
-* Prediction requests can be sent to the backend.
-* The backend can load the trained Scikit-learn model.
-* The model generates predictions from the supplied input.
-* Results are returned to the frontend through the API.
+- The frontend submits prediction requests to the API.
+- FastAPI processes the input.
+- The trained model generates a prediction.
+- The API returns its result to the frontend.
 
-### Illustrative Mode
+### Illustrative Prediction
 
-When the backend is unavailable, the frontend may use its local prediction logic to preserve the demonstration experience.
+If the backend is unavailable, the frontend may use its local illustrative logic to maintain the demonstration experience.
 
-These estimates are illustrative and should not be presented as predictions generated by the trained model.
+These results should not be interpreted as predictions produced by the trained machine learning model.
 
-**Important:** Always check the application's live status indicator and verify the API response when demonstrating the machine learning functionality.
+**Always verify the active prediction mode before interpreting or demonstrating model results.**
+
+---
+
+## 🎯 Project Objectives
+
+- Build an AI-powered academic analysis application.
+- Integrate a frontend dashboard with backend APIs.
+- Explore machine learning-based academic performance prediction.
+- Process academic data using Python.
+- Visualize academic performance indicators.
+- Store application records using MongoDB.
+- Deploy frontend and backend services.
+- Explore the integration of AI, web development, and data analytics.
 
 ---
 
 ## 🔮 Future Enhancements
 
-Potential improvements include:
-
-* Student authentication and role-based access control.
-* Faculty and administrator dashboards backed by real database records.
-* Improved model evaluation using held-out test data.
-* Model explainability based on validated SHAP calculations.
-* Exportable academic performance reports.
-* More comprehensive prediction history and analytics.
-* Automated testing and continuous integration.
-* Improved accessibility and mobile responsiveness.
-
----
-
-## 📜 License
-
-This project is licensed under the Apache License 2.0.
-
-If you distribute this project under Apache-2.0, include the applicable `LICENSE` file in the repository.
+- [ ] Implement comprehensive authentication.
+- [ ] Add role-based access control.
+- [ ] Integrate real faculty and student database records.
+- [ ] Improve model evaluation using independent test datasets.
+- [ ] Add validated model explainability.
+- [ ] Enable downloadable academic reports.
+- [ ] Expand academic analytics and historical comparisons.
+- [ ] Add comprehensive automated testing.
+- [ ] Improve accessibility and responsive design.
+- [ ] Implement a fully connected faculty/admin workflow.
 
 ---
 
-## 👨‍💻 Author
+## 👨‍💻 Developer
 
-**Naveen Asundi**
+<div align="center">
 
-* GitHub: [Naveen25-As](https://github.com/Naveen25-As)
-* LinkedIn: [Connect with me](https://www.linkedin.com/in/naveen-asundi-0a75b739/)
+### Naveen Asundi
+
+**BCA – Artificial Intelligence | Software Development**
+
+Interested in software engineering, AI, full-stack development, and building practical applications.
+
+<br>
+
+<a href="https://github.com/Naveen25-As">
+<img src="https://img.shields.io/badge/GitHub-Naveen25--As-181717?style=for-the-badge&logo=github" />
+</a>
+
+<a href="https://linkedin.com/in/naveen-asundi-0a75b739/">
+<img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
+</a>
+
+</div>
 
 ---
 
-⭐ **If you find StudentAI interesting, explore the live demo and check out the source code!**
+<div align="center">
+
+### StudentAI
+
+*Turning academic data into meaningful insights.*
+
+⭐ Explore the live application and repository.
+
+</div>
